@@ -1,3 +1,2 @@
 # Mi primer Wiki
-
-[lll](https://gist.github.com/dasdo/9ff71c5c0efa037441b6)
+[ComandosGit](https://gist.github.com/dasdo/9ff71c5c0efa037441b6)
