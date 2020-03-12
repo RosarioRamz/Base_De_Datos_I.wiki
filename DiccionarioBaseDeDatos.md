@@ -1,0 +1,1 @@
+[Diccionario](file:///media/labso08/RAMIREZ/Cuarto%20Semestre/Base%20de%20Datos%20I/DiccionarioBaseDeDatosTarea)
